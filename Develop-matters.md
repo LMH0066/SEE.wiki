@@ -1,6 +1,6 @@
 ## Develop environment prepare
 ```
-conda create -n scce python=3.8
+conda create -n scce python=3.8 libffi=3.3
 conda activate scce
 pip install poetry
 poetry install
