@@ -7,6 +7,10 @@ poetry install
 ```
 
 ## instruction
+### pytest
+```
+poetry run pytest tests/<filename>.py -k <funcname>
+```
 ### PyPI
 ```
 poetry build
