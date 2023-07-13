@@ -4,6 +4,7 @@ conda create -n scce python=3.8 libffi=3.3
 conda activate scce
 pip install poetry
 poetry install
+pip install torch --index-url https://download.pytorch.org/whl/cu118
 ```
 
 ## instruction
